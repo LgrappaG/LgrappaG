@@ -2,8 +2,8 @@
   <style>.m { font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Consolas, monospace; }</style>
   <rect width="410" height="64" rx="6" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
   <circle cx="18" cy="24" r="3.5" fill="#5eead4"/>
-  <text x="29" y="27.5" class="m" font-size="10.5" fill="#c9d1d9">last push: <tspan fill="#e6edf3" font-weight="700">Heliodon</tspan> (1d)</text>
-  <text x="394" y="27.5" class="m" font-size="10" fill="#8b949e" text-anchor="end">363 commits &#183; 12 public</text>
+  <text x="29" y="27.5" class="m" font-size="10.5" fill="#c9d1d9">last push: <tspan fill="#e6edf3" font-weight="700">Heliodon</tspan> (today)</text>
+  <text x="394" y="27.5" class="m" font-size="10" fill="#8b949e" text-anchor="end">365 commits &#183; 12 public</text>
   <text x="18" y="47" class="m" font-size="10" fill="#6e7681">portfolio</text>
   <text x="394" y="47" class="m" font-size="10.5" font-weight="600" fill="#58a6ff" text-anchor="end">&#8599; lgrappag.github.io/portfolio</text>
 </svg>
