@@ -19,5 +19,5 @@
 </p>
 
 <p align="center">
-  <!-- SPOTIFY_LINK_START --><a href="https://open.spotify.com/track/5pS5TjcUKb8rWQSqgZ2MSm"><img src="./assets/spotify.svg" alt="Spotify On Rotation" width="49%" /></a><!-- SPOTIFY_LINK_END -->&nbsp;<a href="https://lgrappag.github.io/portfolio/"><img src="./assets/status.svg" alt="Status & Portfolio" width="49%" /></a>
+  <!-- SPOTIFY_LINK_START --><a href="https://open.spotify.com/track/4LJed63I60W8FpsKFyFl1h"><img src="./assets/spotify.svg" alt="Spotify On Rotation" width="49%" /></a><!-- SPOTIFY_LINK_END -->&nbsp;<a href="https://lgrappag.github.io/portfolio/"><img src="./assets/status.svg" alt="Status & Portfolio" width="49%" /></a>
 </p>

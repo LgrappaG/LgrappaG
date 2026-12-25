@@ -11,7 +11,7 @@
     <text x="294" y="54" class="m" font-weight="700" fill="#e6edf3" text-anchor="end">12</text>
 
     <text x="18" y="78">&#9719;  Contributions (12m):</text>
-    <text x="294" y="78" class="m" font-weight="700" fill="#e6edf3" text-anchor="end">366</text>
+    <text x="294" y="78" class="m" font-weight="700" fill="#e6edf3" text-anchor="end">369</text>
 
     <text x="18" y="102">&#9635;  Public Repositories:</text>
     <text x="294" y="102" class="m" font-weight="700" fill="#e6edf3" text-anchor="end">12</text>
@@ -26,7 +26,7 @@
     <circle r="31" fill="none" stroke="#152b29" stroke-width="6"/>
     <circle r="31" fill="none" stroke="#5eead4" stroke-width="6" stroke-linecap="round"
             stroke-dasharray="140.2 194.8" transform="rotate(-90)"/>
-    <text y="-1" class="m" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle">366</text>
+    <text y="-1" class="m" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle">369</text>
     <text y="13" class="m" font-size="8.5" fill="#8b949e" text-anchor="middle">12M</text>
   </g>
 </svg>
